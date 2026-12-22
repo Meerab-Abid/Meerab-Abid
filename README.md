@@ -2,7 +2,7 @@
 
 ### Computer Science Student
 
- I love Python | Java | SQL | DSA | Graphics Designing
+ Interested in Python | Java | SQL | DSA | Graphics Designing
  I'm currently learning and exploring new things
  Goal: Keep learning, build cool projects and get an Internship
 
