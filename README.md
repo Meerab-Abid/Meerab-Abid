@@ -2,9 +2,9 @@
 
 ### Computer Science Student
 
-💻 I love Python | Java | SQL | DSA | Graphics Designing
-🌱 I'm currently learning and exploring new things
-🎯 Goal: Keep learning, build cool projects and get an Internship
+ I love Python | Java | SQL | DSA | Graphics Designing
+ I'm currently learning and exploring new things
+ Goal: Keep learning, build cool projects and get an Internship
 
 ### 🚀 My Project
 [DSA-Escape-Room](https://github.com/meerab-abid/DSA-Escape-Room) - A fun learning game I made in Java
