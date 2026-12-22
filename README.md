@@ -1,27 +1,17 @@
-# Hi there, I'm Meerab Abid 👋
+# Hi there, I'm Meerab 👋
 
-### ✨ Computer Science Student | Aspiring Software Developer
+### Computer Science Student
 
-I'm a passionate CS student who loves turning ideas into code. Currently focused on mastering Data Structures & Algorithms and building fun projects in Java & Python.
+💻 I love Python | Java | SQL | DSA | Graphics Designing
+🌱 I'm currently learning and exploring new things
+🎯 Goal: Keep learning, build cool projects and get an Internship
 
----
-
-### 🚀 What I'm Working On
-- 🎮 **DSA-Escape-Room** - A Java-based game to learn DSA in a fun way
-- 📚 Learning DSA, OOP & Database Management
-- 🌱 Exploring Web Development
-
-### 💻 Tech Stack
-`Java` `Python` `SQL` `HTML` `CSS` `Git` `GitHub`
+### 🚀 My Project
+[DSA-Escape-Room](https://github.com/meerab-abid/DSA-Escape-Room) - A fun learning game I made in Java
 
 ### 🎯 Goals for 2026
-- [ ] Master DSA
+- [ ] Improve SQL & Python
 - [ ] Build 5+ Projects
 - [ ] Get an Internship
 
----
-
-### 📫 Let's Connect!
-[[LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meerab-abid/)
-
-> "Code. Learn. Grow. Repeat." ✨
+[LinkedIn](https://www.linkedin.com/in/meerab-abid/)
